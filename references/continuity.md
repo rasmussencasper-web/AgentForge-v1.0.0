@@ -1,0 +1,2 @@
+# Continuity
+At each milestone record the objective, acceptance criteria, files touched, decisions, test commands, outcomes, remaining tasks and blockers. Keep checkpoints small and free of secrets. Read the latest checkpoint and inspect current source before resuming; do not assume the working tree is unchanged. Use bounded retries and explicit recovery of interrupted tasks. A skill is not a scheduler: continuation requires an active host or separately configured automation.

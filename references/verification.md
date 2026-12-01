@@ -1,0 +1,2 @@
+# Verification
+Reproduce the failure first when feasible. Collect a minimal failing example, expected versus actual output and environmental context. Form a hypothesis, change one relevant variable, and rerun. Cover normal, boundary and failure cases. Add regression tests for confirmed defects. Distinguish tests run, tests passed, tests failed and tests not run. Do not modify tests merely to conceal a failure. Record commands and exit status; redact secrets from logs.

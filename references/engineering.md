@@ -1,0 +1,2 @@
+# Engineering
+Define contracts and invariants before implementation. Prefer existing abstractions to new frameworks. Validate inputs at trust boundaries; use explicit errors, bounded resource usage and transactional updates where necessary. Consider empty inputs, timeouts, concurrency, retries, pagination and backward compatibility. Separate pure logic from I/O. Avoid speculative abstractions. Review dependency licenses and versions before adoption. Keep patches scoped and reversible.

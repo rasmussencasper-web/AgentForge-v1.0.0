@@ -1,0 +1,2 @@
+# Design
+Reuse design tokens and components. Preserve consistent typography, spacing and interaction states. Cover loading, empty, error, disabled and success states. Check keyboard navigation, focus visibility, semantic labels, contrast and responsive behavior. Use real content where authorized; distinguish mock data from live data. Verify UI behavior in an available browser or test harness and disclose unverified visual assumptions.
